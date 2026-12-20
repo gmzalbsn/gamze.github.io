@@ -2,6 +2,51 @@ document.addEventListener("DOMContentLoaded", function () {
   
   const projects = [
     {
+      id: "project11",
+      title: "Spinner Evolution",
+      cardText: "Building the clan system and clan spinner battles...",
+      coverImage: "Assets/Portfolio/proje11_1.jpg",
+      modalText:
+        "Spinner Evolution is a launch-and-evolve mobile game by Hypermonk Games, live on the App Store. As part of the LiveOps team, I am building the game's clan system from the ground up, including clan-based spinner battles where players fight each other with their spinners.",
+      media: [
+        { type: "image", src: "Assets/Portfolio/proje11_1.jpg", alt: "Spinner Evolution" },
+      ],
+      links: [
+        { label: "App Store", href: "https://apps.apple.com/tr/app/spinner-evolution/id6797758873" },
+      ],
+    },
+
+    {
+      id: "project10",
+      title: "Drive 2 Climb: Offroad 4x4",
+      cardText: "LiveOps features, A/B tests and IAP for a live off-road game...",
+      coverImage: "Assets/Portfolio/proje10_1.jpg",
+      modalText:
+        "Drive 2 Climb is an off-road hill climbing game by Hypermonk Games. On the LiveOps team, I run A/B tests, build in-app purchase (IAP) offers and LiveOps features, fix bugs and work on performance improvements for the live game.",
+      media: [
+        { type: "image", src: "Assets/Portfolio/proje10_1.jpg", alt: "Drive 2 Climb" },
+      ],
+      links: [
+        { label: "App Store", href: "https://apps.apple.com/tr/app/drive-2-climb-offroad-4x4/id6758945898" },
+      ],
+    },
+
+    {
+      id: "project9",
+      title: "Highway Overtake - Car Racing",
+      cardText: "LiveOps features, A/B tests and IAP for a live racing game...",
+      coverImage: "Assets/Portfolio/proje9_1.jpg",
+      modalText:
+        "Highway Overtake is a traffic racing and car tuning game by Hypermonk Games. On the LiveOps team, I run A/B tests, build in-app purchase (IAP) offers and LiveOps features, fix bugs and work on performance improvements for the live game.",
+      media: [
+        { type: "image", src: "Assets/Portfolio/proje9_1.jpg", alt: "Highway Overtake" },
+      ],
+      links: [
+        { label: "App Store", href: "https://apps.apple.com/tr/app/highway-overtake-car-racing/id6463229324" },
+      ],
+    },
+
+    {
       id: "project8",
       title: "Disc Arena",
       cardText: "Fast-paced arena game built around physics-based collision mechanics...",
