@@ -279,11 +279,17 @@ function typeEffect() {
       ? `<p>${p.links.map(l => `<a href="${escapeHtml(l.href)}" target="_blank" rel="noreferrer">${escapeHtml(l.label)}</a>`).join(" | ")}</p>`
       : "";
 
-    const mediaItemsHtml = (p.media || []).map((m) => {
+    // Show the video first so visitors see it right away
+    const orderedMedia = [...(p.media || [])].sort(
+      (a, b) => (b.type === "video") - (a.type === "video")
+    );
+
+    const mediaItemsHtml = orderedMedia.map((m) => {
       if (m.type === "video") {
+        const poster = m.poster || m.src.replace(/\.mp4$/i, "_poster.jpg");
         return `
           <div class="carousel-item">
-            <video width="100%" height="315" controls>
+            <video controls playsinline preload="metadata" poster="${escapeHtml(poster)}">
               <source src="${escapeHtml(m.src)}" type="video/mp4">
             </video>
           </div>
