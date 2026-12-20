@@ -10,6 +10,10 @@ document.addEventListener("DOMContentLoaded", function () {
         "Spinner Evolution is a launch-and-evolve mobile game by Hypermonk Games, live on the App Store. As part of the LiveOps team, I am building the game's clan system from the ground up, including clan-based spinner battles where players fight each other with their spinners.",
       media: [
         { type: "image", src: "Assets/Portfolio/proje11_1.jpg", alt: "Spinner Evolution" },
+        { type: "image", src: "Assets/Portfolio/proje11_2.jpg", alt: "Spinner Evolution 1" },
+        { type: "image", src: "Assets/Portfolio/proje11_3.jpg", alt: "Spinner Evolution 2" },
+        { type: "image", src: "Assets/Portfolio/proje11_4.jpg", alt: "Spinner Evolution 3" },
+        { type: "image", src: "Assets/Portfolio/proje11_5.jpg", alt: "Spinner Evolution 4" },
       ],
       links: [
         { label: "App Store", href: "https://apps.apple.com/tr/app/spinner-evolution/id6797758873" },
@@ -25,6 +29,9 @@ document.addEventListener("DOMContentLoaded", function () {
         "Drive 2 Climb is an off-road hill climbing game by Hypermonk Games. On the LiveOps team, I run A/B tests, build in-app purchase (IAP) offers and LiveOps features, fix bugs and work on performance improvements for the live game.",
       media: [
         { type: "image", src: "Assets/Portfolio/proje10_1.jpg", alt: "Drive 2 Climb" },
+        { type: "image", src: "Assets/Portfolio/proje10_2.jpg", alt: "Drive 2 Climb 1" },
+        { type: "image", src: "Assets/Portfolio/proje10_3.jpg", alt: "Drive 2 Climb 2" },
+        { type: "image", src: "Assets/Portfolio/proje10_4.jpg", alt: "Drive 2 Climb 3" },
       ],
       links: [
         { label: "App Store", href: "https://apps.apple.com/tr/app/drive-2-climb-offroad-4x4/id6758945898" },
@@ -40,6 +47,9 @@ document.addEventListener("DOMContentLoaded", function () {
         "Highway Overtake is a traffic racing and car tuning game by Hypermonk Games. On the LiveOps team, I run A/B tests, build in-app purchase (IAP) offers and LiveOps features, fix bugs and work on performance improvements for the live game.",
       media: [
         { type: "image", src: "Assets/Portfolio/proje9_1.jpg", alt: "Highway Overtake" },
+        { type: "image", src: "Assets/Portfolio/proje9_2.jpg", alt: "Highway Overtake 1" },
+        { type: "image", src: "Assets/Portfolio/proje9_3.jpg", alt: "Highway Overtake 2" },
+        { type: "image", src: "Assets/Portfolio/proje9_4.jpg", alt: "Highway Overtake 3" },
       ],
       links: [
         { label: "App Store", href: "https://apps.apple.com/tr/app/highway-overtake-car-racing/id6463229324" },
